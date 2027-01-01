@@ -28,8 +28,8 @@
       <rect x="25" y="80" width="1" height="4" rx="2" fill="#bd93f9" opacity="0.7"/>
       <rect x="25" y="80" width="200" height="4" rx="2" fill="#44475a" opacity="0.3"/>
 
-      <!-- Row 2: 💻 Commits (2026) -->
-      <text x="25" y="103" class="stat label">💻 Commits (2026)</text>
+      <!-- Row 2: 💻 Commits (2027) -->
+      <text x="25" y="103" class="stat label">💻 Commits (2027)</text>
       <text x="310" y="103" class="stat value">121</text>
       <rect x="25" y="108" width="200" height="4" rx="2" fill="#50fa7b" opacity="0.7"/>
       <rect x="25" y="108" width="200" height="4" rx="2" fill="#44475a" opacity="0.3"/>
